@@ -1,0 +1,28 @@
+const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+
+const getToken = () => {
+  const raw = localStorage.getItem('authToken');
+  return raw ? JSON.parse(raw) : null;
+};
+
+const request = async (path, options = {}) => {
+  const token = getToken();
+  const res = await fetch(`${BASE_URL}${path}`, {
+    ...options,
+    headers: {
+      'Content-Type': 'application/json',
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+      ...options.headers,
+    },
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || 'Request failed');
+  return data;
+};
+
+export const api = {
+  post:  (path, body) => request(path, { method: 'POST',  body: JSON.stringify(body) }),
+  get:   (path)       => request(path, { method: 'GET' }),
+  put:   (path, body) => request(path, { method: 'PUT',   body: JSON.stringify(body) }),
+  patch: (path, body) => request(path, { method: 'PATCH', body: JSON.stringify(body) }),
+};
