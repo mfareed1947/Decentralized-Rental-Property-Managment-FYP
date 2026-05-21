@@ -107,7 +107,7 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Backend & Auth | 0/TBD | Not started | - |
+| 1. Backend & Auth | 4/4 | In verification | 2026-05-21 |
 | 2. Property API | 0/TBD | Not started | - |
 | 3. Smart Contracts | 0/TBD | Not started | - |
 | 4. Payments & History | 0/TBD | Not started | - |

@@ -5,33 +5,33 @@
 See: .planning/PROJECT.md (updated 2026-05-19)
 
 **Core value:** A guest can browse listings, sign a rental agreement via MetaMask, and pay rent — all enforced and recorded on the Ethereum blockchain.
-**Current focus:** Phase 1 — Backend & Auth
+**Current focus:** Phase 1 — Backend & Auth (in verification)
 
 ## Current Position
 
 Phase: 1 of 7 (Backend & Auth)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-05-19 — Roadmap and STATE initialized
+Plan: 4 of 4 complete
+Status: All plans executed — running verification
+Last activity: 2026-05-21 — Phase 1 plans executed (plans 01-02 through 01-05)
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [█░░░░░░░░░] 14%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
-- Average duration: -
-- Total execution time: 0 hours
+- Total plans completed: 4
+- Average duration: ~6 minutes/plan
+- Total execution time: ~25 minutes
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 1. Backend & Auth | 4 | 25 min | 6 min |
 
 **Recent Trend:**
-- Last 5 plans: none yet
-- Trend: -
+- Last 5 plans: 01-02 (scaffolding), 01-03 (models), 01-04 (routes), 01-05 (frontend wiring)
+- Trend: Steady
 
 *Updated after each plan completion*
 
@@ -45,23 +45,27 @@ Recent decisions affecting current work:
 - Init: Frontend is complete with mock data — do not touch UI phases
 - Init: Auth is dual (JWT email/password + MetaMask wallet linking), not either/or
 - Init: Target network is Sepolia testnet, not mainnet
+- Phase 1: Simple wallet address storage chosen over SIWE (user already JWT-auth'd before linking)
+- Phase 1: JWT stored in localStorage as `authToken` key (JSON.stringify'd)
+- Phase 1: MongoDB Atlas M0 free cluster used (no local MongoDB)
+- Phase 1: `sparse: true` on walletAddress prevents E11000 for users without wallets
 
 ### Pending Todos
 
-None yet.
+None.
 
 ### Blockers/Concerns
 
-None yet.
+None.
 
 ## Deferred Items
 
 | Category | Item | Status | Deferred At |
 |----------|------|--------|-------------|
-| *(none)* | | | |
+| AUTH-03 | SIWE (Sign-In with Ethereum) for wallet linking | Deferred to Phase 3 | Phase 1 |
 
 ## Session Continuity
 
-Last session: 2026-05-19
-Stopped at: Roadmap created, STATE initialized — ready to plan Phase 1
+Last session: 2026-05-21
+Stopped at: Phase 1 all plans executed — running verifier
 Resume file: None
