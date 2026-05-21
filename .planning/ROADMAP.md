@@ -8,7 +8,7 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
 
 ## Phases
 
-- [ ] **Phase 1: Backend & Auth** - Node.js/Express API, MongoDB, JWT auth with email/password and MetaMask wallet linking
+- [x] **Phase 1: Backend & Auth** - Node.js/Express API, MongoDB, JWT auth with email/password and MetaMask wallet linking
 - [ ] **Phase 2: Property API** - Real property CRUD backed by MongoDB, image uploads, search/filter endpoints, admin approval flow
 - [ ] **Phase 3: Smart Contracts** - RentalAgreement.sol with escrow, payment schedule, events; Hardhat test suite
 - [ ] **Phase 4: Payments & History** - On-chain rent payment flow wired to frontend, payment mirroring to DB, transaction history views
@@ -107,7 +107,7 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Backend & Auth | 4/4 | In verification | 2026-05-21 |
+| 1. Backend & Auth | 4/4 | Complete | 2026-05-21 |
 | 2. Property API | 0/TBD | Not started | - |
 | 3. Smart Contracts | 0/TBD | Not started | - |
 | 4. Payments & History | 0/TBD | Not started | - |

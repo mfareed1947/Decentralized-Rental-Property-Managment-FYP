@@ -5,14 +5,14 @@
 See: .planning/PROJECT.md (updated 2026-05-19)
 
 **Core value:** A guest can browse listings, sign a rental agreement via MetaMask, and pay rent — all enforced and recorded on the Ethereum blockchain.
-**Current focus:** Phase 1 — Backend & Auth (in verification)
+**Current focus:** Phase 2 — Property API (next up)
 
 ## Current Position
 
 Phase: 1 of 7 (Backend & Auth)
 Plan: 4 of 4 complete
-Status: All plans executed — running verification
-Last activity: 2026-05-21 — Phase 1 plans executed (plans 01-02 through 01-05)
+Status: Phase 1 complete
+Last activity: 2026-05-21 — Phase 1 fully verified and complete
 
 Progress: [█░░░░░░░░░] 14%
 
