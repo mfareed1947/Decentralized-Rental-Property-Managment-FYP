@@ -11,11 +11,11 @@
 
 ### Property Listings
 - [ ] **PROP-01**: Landlord can create a property listing with title, type, location, price, rent, beds, baths, area, images
-- [ ] **PROP-02**: Property listings persist in MongoDB (replace all mock data)
-- [ ] **PROP-03**: Guest can search properties by location keyword
-- [ ] **PROP-04**: Guest can filter by price range, property type, beds
-- [ ] **PROP-05**: Property images uploaded to server/cloud and served via URL
-- [ ] **PROP-06**: Admin can approve or reject a landlord's listing
+- [x] **PROP-02**: Property listings persist in MongoDB (replace all mock data)
+- [x] **PROP-03**: Guest can search properties by location keyword
+- [x] **PROP-04**: Guest can filter by price range, property type, beds
+- [x] **PROP-05**: Property images uploaded to server/cloud and served via URL
+- [x] **PROP-06**: Admin can approve or reject a landlord's listing
 
 ### Smart Contracts
 - [ ] **CONTRACT-01**: RentalAgreement.sol manages terms, tenant, landlord, start/end dates, monthly rent
@@ -85,11 +85,11 @@
 | AUTH-04 | Phase 1 — Backend & Auth | Pending |
 | AUTH-05 | Phase 1 — Backend & Auth | Pending |
 | PROP-01 | Phase 2 — Property API | In progress (model created; controller/routes in 02-03) |
-| PROP-02 | Phase 2 — Property API | In progress (model created; wiring in 02-04/05) |
-| PROP-03 | Phase 2 — Property API | Pending |
-| PROP-04 | Phase 2 — Property API | Pending |
-| PROP-05 | Phase 2 — Property API | In progress (cloudinary config + upload middleware created; upload logic in 02-03) |
-| PROP-06 | Phase 2 — Property API | Pending |
+| PROP-02 | Phase 2 — Property API | Complete (02-05) |
+| PROP-03 | Phase 2 — Property API | Complete (02-05) |
+| PROP-04 | Phase 2 — Property API | Complete (02-05) |
+| PROP-05 | Phase 2 — Property API | Complete (02-03/04) |
+| PROP-06 | Phase 2 — Property API | Complete (02-05) |
 | CONTRACT-01 | Phase 3 — Smart Contracts | Pending |
 | CONTRACT-02 | Phase 3 — Smart Contracts | Pending |
 | CONTRACT-03 | Phase 3 — Smart Contracts | Pending |

@@ -45,8 +45,8 @@ Plans:
 - [x] 02-01-PLAN.md — Install multer + cloudinary packages; add Cloudinary env vars to server/.env (human checkpoint)
 - [x] 02-02-PLAN.md — Create server/config/cloudinary.js, server/middleware/uploadMiddleware.js, server/models/Property.js
 - [x] 02-03-PLAN.md — Create propertyController.js, propertyRoutes.js; mount router in server/index.js
-- [ ] 02-04-PLAN.md — Wire LandlordProperties.jsx to real API with multipart image upload CRUD
-- [ ] 02-05-PLAN.md — Wire PropertyListings.jsx, Home.jsx, LatestProperty.jsx, PropertyDetail.jsx, PropertiesManagement.jsx to real API
+- [x] 02-04-PLAN.md — Wire LandlordProperties.jsx to real API with multipart image upload CRUD
+- [x] 02-05-PLAN.md — Wire PropertyListings.jsx, Home.jsx, LatestProperty.jsx, PropertyDetail.jsx, PropertiesManagement.jsx to real API
 **UI hint**: yes
 
 ### Phase 3: Smart Contracts
@@ -114,7 +114,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Backend & Auth | 4/4 | Complete | 2026-05-21 |
-| 2. Property API | 2/5 | In progress | - |
+| 2. Property API | 5/5 | Complete | 2026-06-02 |
 | 3. Smart Contracts | 0/TBD | Not started | - |
 | 4. Payments & History | 0/TBD | Not started | - |
 | 5. Profiles & Ratings | 0/TBD | Not started | - |

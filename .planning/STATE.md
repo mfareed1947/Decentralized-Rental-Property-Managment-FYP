@@ -10,11 +10,11 @@ See: .planning/PROJECT.md (updated 2026-05-19)
 ## Current Position
 
 Phase: 2 of 7 (Property API)
-Plan: 4 of 5 complete
-Status: Executing
-Last activity: 2026-06-02 — 02-04 complete: LandlordProperties.jsx rewritten with real API CRUD (multipart upload, GET /mine, DELETE), api.js delete method added
+Plan: 5 of 5 complete
+Status: Phase 2 Complete
+Last activity: 2026-06-02 — 02-05 complete: PropertyListings/Home/LatestProperty/PropertyDetail/PropertiesManagement wired to real API; admin approve/reject added
 
-Progress: [████░░░░░░] 33%
+Progress: [████████░░] 40%
 
 ## Performance Metrics
 
@@ -54,6 +54,8 @@ Recent decisions affecting current work:
 - Phase 2: $text at root MongoDB filter level — cannot nest inside $or
 - Phase 2: Landlord routes never copy status from req.body; status only mutated by admin approve/reject endpoints
 - Phase 2: Admin PropertiesManagement fetches all statuses via status=all param (not defaulting to active)
+- Phase 2: LatestProperty owns its own fetch + grid (not delegating to PropertyListings) to support independent search/filter UI
+- Phase 2: PropertyListings accepts optional 'properties' prop with fallback to internal mock for Home page backward compat
 
 ### Pending Todos
 
@@ -72,5 +74,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-06-02
-Stopped at: Phase 2 plan 02-04 complete — LandlordProperties.jsx wired to real API, api.js delete added
+Stopped at: Phase 2 plan 02-05 complete — all 5 frontend pages wired to real API; Phase 2 fully complete
 Resume file: None
