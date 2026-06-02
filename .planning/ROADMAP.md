@@ -44,7 +44,7 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
 Plans:
 - [x] 02-01-PLAN.md — Install multer + cloudinary packages; add Cloudinary env vars to server/.env (human checkpoint)
 - [x] 02-02-PLAN.md — Create server/config/cloudinary.js, server/middleware/uploadMiddleware.js, server/models/Property.js
-- [ ] 02-03-PLAN.md — Create propertyController.js, propertyRoutes.js; mount router in server/index.js
+- [x] 02-03-PLAN.md — Create propertyController.js, propertyRoutes.js; mount router in server/index.js
 - [ ] 02-04-PLAN.md — Wire LandlordProperties.jsx to real API with multipart image upload CRUD
 - [ ] 02-05-PLAN.md — Wire PropertyListings.jsx, Home.jsx, LatestProperty.jsx, PropertyDetail.jsx, PropertiesManagement.jsx to real API
 **UI hint**: yes
