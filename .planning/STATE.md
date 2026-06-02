@@ -5,14 +5,14 @@
 See: .planning/PROJECT.md (updated 2026-05-19)
 
 **Core value:** A guest can browse listings, sign a rental agreement via MetaMask, and pay rent — all enforced and recorded on the Ethereum blockchain.
-**Current focus:** Phase 2 — Property API (next up)
+**Current focus:** Phase 2 — Property API (ready to execute)
 
 ## Current Position
 
-Phase: 1 of 7 (Backend & Auth)
-Plan: 4 of 4 complete
-Status: Phase 1 complete
-Last activity: 2026-05-21 — Phase 1 fully verified and complete
+Phase: 2 of 7 (Property API)
+Plan: 0 of 5 complete
+Status: Ready to execute
+Last activity: 2026-06-02 — Phase 2 planned, 5 plans in 3 waves, verification passed
 
 Progress: [█░░░░░░░░░] 14%
 
@@ -49,6 +49,11 @@ Recent decisions affecting current work:
 - Phase 1: JWT stored in localStorage as `authToken` key (JSON.stringify'd)
 - Phase 1: MongoDB Atlas M0 free cluster used (no local MongoDB)
 - Phase 1: `sparse: true` on walletAddress prevents E11000 for users without wallets
+- Phase 2: Cloudinary (not multer-storage-cloudinary) — incompatible with cloudinary@2.x; use memoryStorage + direct upload
+- Phase 2: Frontend image uploads use raw fetch() (omit Content-Type) — api.js always injects application/json which breaks multipart
+- Phase 2: $text at root MongoDB filter level — cannot nest inside $or
+- Phase 2: Landlord routes never copy status from req.body; status only mutated by admin approve/reject endpoints
+- Phase 2: Admin PropertiesManagement fetches all statuses via status=all param (not defaulting to active)
 
 ### Pending Todos
 

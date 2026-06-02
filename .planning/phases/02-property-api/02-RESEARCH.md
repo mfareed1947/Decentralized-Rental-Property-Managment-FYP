@@ -589,22 +589,25 @@ The mock `listings` array and the UI components use specific field names. The AP
 
 ---
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **Admin PropertiesManagement — should admin also be able to create properties?**
    - What we know: The existing PropertiesManagement page has an "Add Property" button that opens a create modal.
    - What's unclear: The CONTEXT.md only defines admin approve/reject. The create button in the admin page may need to be hidden or wired differently.
    - Recommendation: Hide the "Add Property" button on the admin PropertiesManagement page (admin should not create listings). Only expose approve/reject actions on pending listings.
+   - **RESOLVED:** Admin does NOT create properties. The "Add Property" button is removed from PropertiesManagement. Admin UI shows only approve/reject actions on pending listings (implemented in 02-05).
 
 2. **DELETE endpoint — should deleting a property also delete Cloudinary images?**
    - What we know: Cloudinary charges per stored asset on paid plans. M0 is test-only.
    - What's unclear: CONTEXT.md does not address Cloudinary cleanup on delete.
    - Recommendation: For this phase, skip Cloudinary cleanup on delete (complexity vs value). The images array URLs become orphaned but this is acceptable for development. Flag for Phase 7 (deployment cleanup).
+   - **RESOLVED:** Skip Cloudinary image cleanup on delete for Phase 2. Images become orphaned URLs but acceptable for development/testnet. Flagged for Phase 7 (implemented in 02-03).
 
 3. **Features field — does the landlord form support free-text features or a fixed checklist?**
    - What we know: D-10 says "string array — landlord selects from checklist or types freeform."
    - What's unclear: The current LandlordProperties modal has no `features` field at all.
    - Recommendation: Add a simple textarea that accepts comma-separated values, split on submit into the string array. Defer checklist UI to a polish pass.
+   - **RESOLVED:** Comma-separated textarea in the landlord form; split to string array on submit via `features.split(',').map(f => f.trim()).filter(Boolean)` (implemented in 02-04).
 
 ---
 
