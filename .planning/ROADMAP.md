@@ -42,8 +42,8 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
   5. An admin can approve or reject a pending listing, and only approved listings appear in guest browsing
 **Plans**: 5 plans
 Plans:
-- [ ] 02-01-PLAN.md — Install multer + cloudinary packages; add Cloudinary env vars to server/.env (human checkpoint)
-- [ ] 02-02-PLAN.md — Create server/config/cloudinary.js, server/middleware/uploadMiddleware.js, server/models/Property.js
+- [x] 02-01-PLAN.md — Install multer + cloudinary packages; add Cloudinary env vars to server/.env (human checkpoint)
+- [x] 02-02-PLAN.md — Create server/config/cloudinary.js, server/middleware/uploadMiddleware.js, server/models/Property.js
 - [ ] 02-03-PLAN.md — Create propertyController.js, propertyRoutes.js; mount router in server/index.js
 - [ ] 02-04-PLAN.md — Wire LandlordProperties.jsx to real API with multipart image upload CRUD
 - [ ] 02-05-PLAN.md — Wire PropertyListings.jsx, Home.jsx, LatestProperty.jsx, PropertyDetail.jsx, PropertiesManagement.jsx to real API
@@ -114,7 +114,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Backend & Auth | 4/4 | Complete | 2026-05-21 |
-| 2. Property API | 0/5 | Not started | - |
+| 2. Property API | 2/5 | In progress | - |
 | 3. Smart Contracts | 0/TBD | Not started | - |
 | 4. Payments & History | 0/TBD | Not started | - |
 | 5. Profiles & Ratings | 0/TBD | Not started | - |

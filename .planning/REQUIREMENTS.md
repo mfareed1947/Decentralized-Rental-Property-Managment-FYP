@@ -84,11 +84,11 @@
 | AUTH-03 | Phase 1 — Backend & Auth | Pending |
 | AUTH-04 | Phase 1 — Backend & Auth | Pending |
 | AUTH-05 | Phase 1 — Backend & Auth | Pending |
-| PROP-01 | Phase 2 — Property API | Pending |
-| PROP-02 | Phase 2 — Property API | Pending |
+| PROP-01 | Phase 2 — Property API | In progress (model created; controller/routes in 02-03) |
+| PROP-02 | Phase 2 — Property API | In progress (model created; wiring in 02-04/05) |
 | PROP-03 | Phase 2 — Property API | Pending |
 | PROP-04 | Phase 2 — Property API | Pending |
-| PROP-05 | Phase 2 — Property API | Pending |
+| PROP-05 | Phase 2 — Property API | In progress (cloudinary config + upload middleware created; upload logic in 02-03) |
 | PROP-06 | Phase 2 — Property API | Pending |
 | CONTRACT-01 | Phase 3 — Smart Contracts | Pending |
 | CONTRACT-02 | Phase 3 — Smart Contracts | Pending |
