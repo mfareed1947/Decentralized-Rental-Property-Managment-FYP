@@ -5,6 +5,7 @@ import morgan from 'morgan';
 import helmet from 'helmet';
 import { connectDB } from './config/db.js';
 import authRoutes from './routes/authRoutes.js';
+import propertyRoutes from './routes/propertyRoutes.js';
 import { errorHandler } from './middleware/errorMiddleware.js';
 import User from './models/User.js';
 import { hashPassword } from './utils/hashPassword.js';
@@ -39,6 +40,7 @@ app.use(express.json());
 app.use(morgan('dev'));
 
 app.use('/api/auth', authRoutes);
+app.use('/api/properties', propertyRoutes);
 
 // 404 for any unmatched route
 app.use((req, res) => res.status(404).json({ error: 'Route not found' }));
