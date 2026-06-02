@@ -35,12 +35,18 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
 **Depends on**: Phase 1
 **Requirements**: PROP-01, PROP-02, PROP-03, PROP-04, PROP-05, PROP-06
 **Success Criteria** (what must be TRUE):
-  1. A landlord can submit a property with all fields (title, type, location, price, beds, baths, area, images) and it persists in MongoDB
+  1. A landlord can submit a property with all fields (title, type, location, rent, beds, baths, area, images) and it persists in MongoDB
   2. A guest browsing the listings page sees real properties — no mock data
-  3. A guest can search by location keyword and filter by price range, type, and beds count, returning correct results
+  3. A guest can search by location keyword and filter by rent range, type, and beds count, returning correct results
   4. Property images upload to the server and are served back as URLs visible in the browser
   5. An admin can approve or reject a pending listing, and only approved listings appear in guest browsing
-**Plans**: TBD
+**Plans**: 5 plans
+Plans:
+- [ ] 02-01-PLAN.md — Install multer + cloudinary packages; add Cloudinary env vars to server/.env (human checkpoint)
+- [ ] 02-02-PLAN.md — Create server/config/cloudinary.js, server/middleware/uploadMiddleware.js, server/models/Property.js
+- [ ] 02-03-PLAN.md — Create propertyController.js, propertyRoutes.js; mount router in server/index.js
+- [ ] 02-04-PLAN.md — Wire LandlordProperties.jsx to real API with multipart image upload CRUD
+- [ ] 02-05-PLAN.md — Wire PropertyListings.jsx, Home.jsx, LatestProperty.jsx, PropertyDetail.jsx, PropertiesManagement.jsx to real API
 **UI hint**: yes
 
 ### Phase 3: Smart Contracts
@@ -108,7 +114,7 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Backend & Auth | 4/4 | Complete | 2026-05-21 |
-| 2. Property API | 0/TBD | Not started | - |
+| 2. Property API | 0/5 | Not started | - |
 | 3. Smart Contracts | 0/TBD | Not started | - |
 | 4. Payments & History | 0/TBD | Not started | - |
 | 5. Profiles & Ratings | 0/TBD | Not started | - |
