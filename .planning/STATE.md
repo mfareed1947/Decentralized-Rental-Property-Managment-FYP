@@ -10,11 +10,11 @@ See: .planning/PROJECT.md (updated 2026-05-19)
 ## Current Position
 
 Phase: 2 of 7 (Property API)
-Plan: 3 of 5 complete
+Plan: 4 of 5 complete
 Status: Executing
-Last activity: 2026-06-02 — 02-03 complete: propertyController (8 handlers), propertyRoutes, server/index.js mount at /api/properties
+Last activity: 2026-06-02 — 02-04 complete: LandlordProperties.jsx rewritten with real API CRUD (multipart upload, GET /mine, DELETE), api.js delete method added
 
-Progress: [███░░░░░░░] 27%
+Progress: [████░░░░░░] 33%
 
 ## Performance Metrics
 
@@ -72,5 +72,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-06-02
-Stopped at: Phase 2 plan 02-03 complete — propertyController, propertyRoutes, /api/properties mounted
+Stopped at: Phase 2 plan 02-04 complete — LandlordProperties.jsx wired to real API, api.js delete added
 Resume file: None
