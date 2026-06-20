@@ -854,22 +854,19 @@ contract RentalAgreement is ReentrancyGuard {
 
 ---
 
-## Open Questions
+## Open Questions (RESOLVED)
 
 1. **`hardhat.config.js` vs `hardhat.config.ts`**
-   - What we know: Hardhat 3 supports both; docs show `.ts` in tutorial but `.js` (ESM) works.
-   - What's unclear: Whether to use TypeScript config or plain JS.
-   - Recommendation: Use `.js` (ESM) — no TypeScript build step needed, simpler for this project. If later phases need types, migrate.
+   - Recommendation: Use `.js` (ESM) — no TypeScript build step needed, simpler for this project.
+   - **RESOLVED:** Use `hardhat.config.js` (plain ESM). Implemented in 03-01.
 
 2. **Hardhat 3 `--init` behavior with existing `package.json`**
-   - What we know: Hardhat 3 requires `"type": "module"`. Root `package.json` already has it.
-   - What's unclear: Whether `npx hardhat --init` can be run non-interactively or will overwrite existing config.
-   - Recommendation: Do NOT run `npx hardhat --init`. Hand-author `hardhat.config.js` directly — avoids potential conflicts with the existing `package.json` (which has `"type": "module"` and frontend scripts that Hardhat init would not know to preserve).
+   - Recommendation: Do NOT run `npx hardhat --init`. Hand-author `hardhat.config.js` directly.
+   - **RESOLVED:** Hand-author only. Implemented in 03-01 T2.
 
 3. **Tenant's `approve()` in Phase 4 frontend**
-   - What we know: `safeTransferFrom` needs prior approval; Phase 4 handles frontend wiring.
-   - What's unclear: Whether Phase 4 should use a single `approve(MAX_UINT256)` or per-transaction exact amounts.
-   - Recommendation: Defer to Phase 4. For now, test suite uses exact-amount approve.
+   - Recommendation: Defer to Phase 4. Test suite uses exact-amount approve.
+   - **RESOLVED:** Deferred to Phase 4. Phase 3 tests use exact-amount `approve()` per transaction.
 
 ---
 
