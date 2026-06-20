@@ -18,11 +18,11 @@
 - [x] **PROP-06**: Admin can approve or reject a landlord's listing
 
 ### Smart Contracts
-- [ ] **CONTRACT-01**: RentalAgreement.sol manages terms, tenant, landlord, start/end dates, monthly rent
-- [ ] **CONTRACT-02**: Contract enforces payment schedule — rent due monthly, auto-tracks overdue
-- [ ] **CONTRACT-03**: Security deposit locked in escrow on contract creation, released on lease end
-- [ ] **CONTRACT-04**: Guest can sign rental agreement by calling contract via MetaMask
-- [ ] **CONTRACT-05**: Contract emits events for all state changes (signed, paid, terminated)
+- [x] **CONTRACT-01**: RentalAgreement.sol manages terms, tenant, landlord, start/end dates, monthly rent
+- [x] **CONTRACT-02**: Contract enforces payment schedule — rent due monthly, auto-tracks overdue
+- [x] **CONTRACT-03**: Security deposit locked in escrow on contract creation, released on lease end
+- [x] **CONTRACT-04**: Guest can sign rental agreement by calling contract via MetaMask
+- [x] **CONTRACT-05**: Contract emits events for all state changes (signed, paid, terminated)
 
 ### Payments
 - [ ] **PAYMENT-01**: Guest pays monthly rent by calling contract's payRent() function via MetaMask
@@ -90,11 +90,11 @@
 | PROP-04 | Phase 2 — Property API | Complete (02-05) |
 | PROP-05 | Phase 2 — Property API | Complete (02-03/04) |
 | PROP-06 | Phase 2 — Property API | Complete (02-05) |
-| CONTRACT-01 | Phase 3 — Smart Contracts | Pending |
-| CONTRACT-02 | Phase 3 — Smart Contracts | Pending |
-| CONTRACT-03 | Phase 3 — Smart Contracts | Pending |
-| CONTRACT-04 | Phase 3 — Smart Contracts | Pending |
-| CONTRACT-05 | Phase 3 — Smart Contracts | Pending |
+| CONTRACT-01 | Phase 3 — Smart Contracts | Complete (03-02) |
+| CONTRACT-02 | Phase 3 — Smart Contracts | Complete (03-02) |
+| CONTRACT-03 | Phase 3 — Smart Contracts | Complete (03-02) |
+| CONTRACT-04 | Phase 3 — Smart Contracts | Complete (03-02) |
+| CONTRACT-05 | Phase 3 — Smart Contracts | Complete (03-02) |
 | PAYMENT-01 | Phase 4 — Payments & History | Pending |
 | PAYMENT-02 | Phase 4 — Payments & History | Pending |
 | PAYMENT-03 | Phase 4 — Payments & History | Pending |

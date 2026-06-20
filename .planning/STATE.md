@@ -10,11 +10,11 @@ See: .planning/PROJECT.md (updated 2026-05-19)
 ## Current Position
 
 Phase: 3 of 7 (Smart Contracts)
-Plan: 1 of 4 complete
+Plan: 2 of 4 complete
 Status: Phase 3 In Progress
-Last activity: 2026-06-20 — 03-01 complete: Hardhat 3 toolchain installed, MockUSDT.sol compiling, artifacts/ populated
+Last activity: 2026-06-20 — 03-02 complete: RentalAgreement.sol implemented with USDT escrow, state machine, 4 events, compiles under Solidity 0.8.24
 
-Progress: [████████░░] 43%
+Progress: [█████████░] 50%
 
 ## Performance Metrics
 
@@ -59,6 +59,7 @@ Recent decisions affecting current work:
 - Phase 3: Hardhat 3 rejects empty string URL for networks — use conditional block (only add sepolia when SEPOLIA_RPC_URL set)
 - Phase 3: Node 22.13.0 required by Hardhat 3; invoke via full path to nvm binary when bash shell is locked to 22.12.0
 - Phase 3: MockUSDT uses 18 decimals (not 6) for test parity with frontend ethers.parseUnits("4500", 18) calls
+- Phase 3: RentalAgreement.sol deposit = 2x rent (immutable), payRent() sends direct to landlord (not escrowed), terminate() always returns deposit to _tenant (not msg.sender)
 
 ### Pending Todos
 
@@ -77,5 +78,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-06-20
-Stopped at: Phase 3 plan 03-01 complete — Hardhat toolchain installed, hardhat.config.js authored, MockUSDT.sol compiling
+Stopped at: Phase 3 plan 03-02 complete — RentalAgreement.sol implemented, compiles under Solidity 0.8.24, artifacts/ populated
 Resume file: None

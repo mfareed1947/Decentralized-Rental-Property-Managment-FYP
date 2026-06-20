@@ -62,7 +62,7 @@ Plans:
 **Plans**: 4 plans
 Plans:
 - [x] 03-01-PLAN.md — Install Hardhat 3 + OZ v5; hand-author hardhat.config.js (ESM); write MockUSDT.sol; verify compile
-- [ ] 03-02-PLAN.md — Write complete RentalAgreement.sol (state machine, escrow, events, custom errors, SafeERC20)
+- [x] 03-02-PLAN.md — Write complete RentalAgreement.sol (state machine, escrow, events, custom errors, SafeERC20)
 - [ ] 03-03-PLAN.md — Write full test suite test/RentalAgreement.test.js; all tests green; coverage >90%
 - [ ] 03-04-PLAN.md — Write scripts/deploy.js; extract ABI to src/abi/RentalAgreement.json for Phase 4
 
@@ -120,7 +120,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Backend & Auth | 4/4 | Complete | 2026-05-21 |
 | 2. Property API | 5/5 | Complete | 2026-06-02 |
-| 3. Smart Contracts | 1/4 | In Progress | - |
+| 3. Smart Contracts | 2/4 | In Progress | - |
 | 4. Payments & History | 0/TBD | Not started | - |
 | 5. Profiles & Ratings | 0/TBD | Not started | - |
 | 6. KYC & Disputes | 0/TBD | Not started | - |
