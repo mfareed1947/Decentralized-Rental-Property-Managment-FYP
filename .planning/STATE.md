@@ -10,11 +10,11 @@ See: .planning/PROJECT.md (updated 2026-05-19)
 ## Current Position
 
 Phase: 3 of 7 (Smart Contracts)
-Plan: 3 of 4 complete
-Status: Phase 3 In Progress
-Last activity: 2026-06-20 — 03-03 complete: 34-test Mocha/Chai suite for RentalAgreement.sol, 97.87% line coverage, all tests green
+Plan: 4 of 4 complete
+Status: Phase 3 Complete
+Last activity: 2026-06-20 — 03-04 complete: ESM deploy script + ABI extraction to src/abi/RentalAgreement.json (18 entries)
 
-Progress: [████████████░] 75%
+Progress: [█████████████] 100%
 
 ## Performance Metrics
 
@@ -62,6 +62,8 @@ Recent decisions affecting current work:
 - Phase 3: RentalAgreement.sol deposit = 2x rent (immutable), payRent() sends direct to landlord (not escrowed), terminate() always returns deposit to _tenant (not msg.sender)
 - Phase 3: anyValue must be imported from @nomicfoundation/hardhat-ethers-chai-matchers/withArgs (not hardhat-chai-matchers — that package doesn't exist)
 - Phase 3: Hardhat 3 deprecated .to.be.reverted — use .to.revert(ethers) for generic reverts
+- Phase 3: Hardhat 3 deploy scripts use default in-memory network (no --network flag); --network hardhat causes HHE705
+- Phase 3: Node 22.12.0 not supported by Hardhat 3; must use 22.13.0+ when running npx hardhat commands
 
 ### Pending Todos
 
@@ -80,5 +82,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-06-20
-Stopped at: Phase 3 plan 03-03 complete — 34-test suite passing, 97.87% coverage, test/RentalAgreement.test.js committed at c70e04f
+Stopped at: Phase 3 plan 03-04 complete — deploy script at 79a774a, ABI extracted at 617d005. Phase 3 fully complete.
 Resume file: None
