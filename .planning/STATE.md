@@ -9,12 +9,12 @@ See: .planning/PROJECT.md (updated 2026-05-19)
 
 ## Current Position
 
-Phase: 2 of 7 (Property API)
-Plan: 5 of 5 complete
-Status: Phase 2 Complete
-Last activity: 2026-06-02 — 02-05 complete: PropertyListings/Home/LatestProperty/PropertyDetail/PropertiesManagement wired to real API; admin approve/reject added
+Phase: 3 of 7 (Smart Contracts)
+Plan: 1 of 4 complete
+Status: Phase 3 In Progress
+Last activity: 2026-06-20 — 03-01 complete: Hardhat 3 toolchain installed, MockUSDT.sol compiling, artifacts/ populated
 
-Progress: [████████░░] 40%
+Progress: [████████░░] 43%
 
 ## Performance Metrics
 
@@ -56,6 +56,9 @@ Recent decisions affecting current work:
 - Phase 2: Admin PropertiesManagement fetches all statuses via status=all param (not defaulting to active)
 - Phase 2: LatestProperty owns its own fetch + grid (not delegating to PropertyListings) to support independent search/filter UI
 - Phase 2: PropertyListings accepts optional 'properties' prop with fallback to internal mock for Home page backward compat
+- Phase 3: Hardhat 3 rejects empty string URL for networks — use conditional block (only add sepolia when SEPOLIA_RPC_URL set)
+- Phase 3: Node 22.13.0 required by Hardhat 3; invoke via full path to nvm binary when bash shell is locked to 22.12.0
+- Phase 3: MockUSDT uses 18 decimals (not 6) for test parity with frontend ethers.parseUnits("4500", 18) calls
 
 ### Pending Todos
 
@@ -73,6 +76,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-06-02
-Stopped at: Phase 2 plan 02-05 complete — all 5 frontend pages wired to real API; Phase 2 fully complete
+Last session: 2026-06-20
+Stopped at: Phase 3 plan 03-01 complete — Hardhat toolchain installed, hardhat.config.js authored, MockUSDT.sol compiling
 Resume file: None

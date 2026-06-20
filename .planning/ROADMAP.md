@@ -9,7 +9,7 @@ Starting from a complete React frontend with mock data, this roadmap builds the 
 ## Phases
 
 - [x] **Phase 1: Backend & Auth** - Node.js/Express API, MongoDB, JWT auth with email/password and MetaMask wallet linking
-- [ ] **Phase 2: Property API** - Real property CRUD backed by MongoDB, image uploads, search/filter endpoints, admin approval flow
+- [x] **Phase 2: Property API** - Real property CRUD backed by MongoDB, image uploads, search/filter endpoints, admin approval flow
 - [ ] **Phase 3: Smart Contracts** - RentalAgreement.sol with escrow, payment schedule, events; Hardhat test suite
 - [ ] **Phase 4: Payments & History** - On-chain rent payment flow wired to frontend, payment mirroring to DB, transaction history views
 - [ ] **Phase 5: Profiles & Ratings** - User profile pages populated from real data, landlord rating submission and display
@@ -61,7 +61,7 @@ Plans:
   5. Every state change (signed, rent paid, terminated, deposit released) emits a corresponding event visible in Hardhat test output
 **Plans**: 4 plans
 Plans:
-- [ ] 03-01-PLAN.md — Install Hardhat 3 + OZ v5; hand-author hardhat.config.js (ESM); write MockUSDT.sol; verify compile
+- [x] 03-01-PLAN.md — Install Hardhat 3 + OZ v5; hand-author hardhat.config.js (ESM); write MockUSDT.sol; verify compile
 - [ ] 03-02-PLAN.md — Write complete RentalAgreement.sol (state machine, escrow, events, custom errors, SafeERC20)
 - [ ] 03-03-PLAN.md — Write full test suite test/RentalAgreement.test.js; all tests green; coverage >90%
 - [ ] 03-04-PLAN.md — Write scripts/deploy.js; extract ABI to src/abi/RentalAgreement.json for Phase 4
@@ -120,7 +120,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Backend & Auth | 4/4 | Complete | 2026-05-21 |
 | 2. Property API | 5/5 | Complete | 2026-06-02 |
-| 3. Smart Contracts | 0/4 | Not started | - |
+| 3. Smart Contracts | 1/4 | In Progress | - |
 | 4. Payments & History | 0/TBD | Not started | - |
 | 5. Profiles & Ratings | 0/TBD | Not started | - |
 | 6. KYC & Disputes | 0/TBD | Not started | - |
