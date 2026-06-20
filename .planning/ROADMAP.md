@@ -63,7 +63,7 @@ Plans:
 Plans:
 - [x] 03-01-PLAN.md — Install Hardhat 3 + OZ v5; hand-author hardhat.config.js (ESM); write MockUSDT.sol; verify compile
 - [x] 03-02-PLAN.md — Write complete RentalAgreement.sol (state machine, escrow, events, custom errors, SafeERC20)
-- [ ] 03-03-PLAN.md — Write full test suite test/RentalAgreement.test.js; all tests green; coverage >90%
+- [x] 03-03-PLAN.md — Write full test suite test/RentalAgreement.test.js; all tests green; coverage >90%
 - [ ] 03-04-PLAN.md — Write scripts/deploy.js; extract ABI to src/abi/RentalAgreement.json for Phase 4
 
 ### Phase 4: Payments & History

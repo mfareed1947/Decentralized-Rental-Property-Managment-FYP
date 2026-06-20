@@ -10,11 +10,11 @@ See: .planning/PROJECT.md (updated 2026-05-19)
 ## Current Position
 
 Phase: 3 of 7 (Smart Contracts)
-Plan: 2 of 4 complete
+Plan: 3 of 4 complete
 Status: Phase 3 In Progress
-Last activity: 2026-06-20 — 03-02 complete: RentalAgreement.sol implemented with USDT escrow, state machine, 4 events, compiles under Solidity 0.8.24
+Last activity: 2026-06-20 — 03-03 complete: 34-test Mocha/Chai suite for RentalAgreement.sol, 97.87% line coverage, all tests green
 
-Progress: [█████████░] 50%
+Progress: [████████████░] 75%
 
 ## Performance Metrics
 
@@ -60,6 +60,8 @@ Recent decisions affecting current work:
 - Phase 3: Node 22.13.0 required by Hardhat 3; invoke via full path to nvm binary when bash shell is locked to 22.12.0
 - Phase 3: MockUSDT uses 18 decimals (not 6) for test parity with frontend ethers.parseUnits("4500", 18) calls
 - Phase 3: RentalAgreement.sol deposit = 2x rent (immutable), payRent() sends direct to landlord (not escrowed), terminate() always returns deposit to _tenant (not msg.sender)
+- Phase 3: anyValue must be imported from @nomicfoundation/hardhat-ethers-chai-matchers/withArgs (not hardhat-chai-matchers — that package doesn't exist)
+- Phase 3: Hardhat 3 deprecated .to.be.reverted — use .to.revert(ethers) for generic reverts
 
 ### Pending Todos
 
@@ -78,5 +80,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-06-20
-Stopped at: Phase 3 plan 03-02 complete — RentalAgreement.sol implemented, compiles under Solidity 0.8.24, artifacts/ populated
+Stopped at: Phase 3 plan 03-03 complete — 34-test suite passing, 97.87% coverage, test/RentalAgreement.test.js committed at c70e04f
 Resume file: None
