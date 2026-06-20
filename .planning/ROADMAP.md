@@ -59,7 +59,12 @@ Plans:
   3. The security deposit is locked in the contract on signing and released back on lease end
   4. Monthly rent due dates are tracked on-chain and overdue status is queryable
   5. Every state change (signed, rent paid, terminated, deposit released) emits a corresponding event visible in Hardhat test output
-**Plans**: TBD
+**Plans**: 4 plans
+Plans:
+- [ ] 03-01-PLAN.md — Install Hardhat 3 + OZ v5; hand-author hardhat.config.js (ESM); write MockUSDT.sol; verify compile
+- [ ] 03-02-PLAN.md — Write complete RentalAgreement.sol (state machine, escrow, events, custom errors, SafeERC20)
+- [ ] 03-03-PLAN.md — Write full test suite test/RentalAgreement.test.js; all tests green; coverage >90%
+- [ ] 03-04-PLAN.md — Write scripts/deploy.js; extract ABI to src/abi/RentalAgreement.json for Phase 4
 
 ### Phase 4: Payments & History
 **Goal**: A guest can pay monthly rent through the existing UI via MetaMask, the payment is recorded on-chain and mirrored to MongoDB, and both guest and landlord can see their full transaction history.
@@ -115,7 +120,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Backend & Auth | 4/4 | Complete | 2026-05-21 |
 | 2. Property API | 5/5 | Complete | 2026-06-02 |
-| 3. Smart Contracts | 0/TBD | Not started | - |
+| 3. Smart Contracts | 0/4 | Not started | - |
 | 4. Payments & History | 0/TBD | Not started | - |
 | 5. Profiles & Ratings | 0/TBD | Not started | - |
 | 6. KYC & Disputes | 0/TBD | Not started | - |
