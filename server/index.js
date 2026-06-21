@@ -6,6 +6,7 @@ import helmet from 'helmet';
 import { connectDB } from './config/db.js';
 import authRoutes from './routes/authRoutes.js';
 import propertyRoutes from './routes/propertyRoutes.js';
+import adminRoutes from './routes/adminRoutes.js';
 import { errorHandler } from './middleware/errorMiddleware.js';
 import User from './models/User.js';
 import { hashPassword } from './utils/hashPassword.js';
@@ -31,7 +32,12 @@ const app = express();
 
 app.use(helmet());
 app.use(cors({
-  origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173',
+  origin: (origin, callback) => {
+    const allowed = process.env.CLIENT_ORIGIN;
+    if (allowed) return callback(null, allowed);
+    if (!origin || /^http:\/\/localhost(:\d+)?$/.test(origin)) return callback(null, true);
+    callback(new Error('Not allowed by CORS'));
+  },
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'],
   allowedHeaders: ['Content-Type', 'Authorization'],
   credentials: true,
@@ -41,6 +47,7 @@ app.use(morgan('dev'));
 
 app.use('/api/auth', authRoutes);
 app.use('/api/properties', propertyRoutes);
+app.use('/api/admin', adminRoutes);
 
 // 404 for any unmatched route
 app.use((req, res) => res.status(404).json({ error: 'Route not found' }));

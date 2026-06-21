@@ -36,8 +36,19 @@ export const WalletProvider = ({ children }) => {
     localStorage.setItem('authToken', JSON.stringify(token));
   }, [token]);
 
+  const logout = () => {
+    setToken(null);
+    setAccount(null);
+    setIsConnected(false);
+    setRole(null);
+    localStorage.removeItem('authToken');
+    localStorage.removeItem('walletAccount');
+    localStorage.removeItem('walletConnected');
+    localStorage.removeItem('walletRole');
+  };
+
   return (
-    <WalletContext.Provider value={{ account, setAccount, isConnected, setIsConnected, role, setRole, token, setToken }}>
+    <WalletContext.Provider value={{ account, setAccount, isConnected, setIsConnected, role, setRole, token, setToken, logout }}>
       {children}
     </WalletContext.Provider>
   );

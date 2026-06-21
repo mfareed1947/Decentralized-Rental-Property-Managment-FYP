@@ -38,36 +38,59 @@ export const createProperty = async (req, res, next) => {
 
 export const getProperties = async (req, res, next) => {
   try {
-    const { search, type, minRent, maxRent, beds, page = 1, limit = 9, status } = req.query;
+    const {
+      search, type, minRent, maxRent,
+      beds, baths, minArea, maxArea,
+      features, sortBy,
+      page = 1, limit = 9, status,
+    } = req.query;
 
     const filter = {};
 
     if (!status) {
       filter.status = 'active';
     } else if (status === 'all') {
-      // no status filter — admin sees every status
+      // admin — no status filter
     } else {
       filter.status = status;
     }
 
-    if (search) {
-      filter.$text = { $search: search };
-    }
-    if (type) {
-      filter.type = type;
-    }
+    if (search) filter.$text = { $search: search };
+    if (type) filter.type = type;
+
     if (minRent || maxRent) {
       filter.rent = {};
       if (minRent) filter.rent.$gte = Number(minRent);
       if (maxRent) filter.rent.$lte = Number(maxRent);
     }
-    if (beds) {
-      filter.beds = Number(beds);
+
+    if (beds) filter.beds = { $gte: Number(beds) };
+    if (baths) filter.baths = { $gte: Number(baths) };
+
+    if (minArea || maxArea) {
+      filter.area = {};
+      if (minArea) filter.area.$gte = Number(minArea);
+      if (maxArea) filter.area.$lte = Number(maxArea);
     }
+
+    // features: comma-separated list — property must include ALL selected features
+    if (features) {
+      const featureList = features.split(',').map((f) => f.trim()).filter(Boolean);
+      if (featureList.length) filter.features = { $all: featureList };
+    }
+
+    const sortMap = {
+      newest:    { createdAt: -1 },
+      priceAsc:  { rent: 1 },
+      priceDesc: { rent: -1 },
+      areaAsc:   { area: 1 },
+      areaDesc:  { area: -1 },
+    };
+    const sort = sortMap[sortBy] || { createdAt: -1 };
 
     const skip = (Number(page) - 1) * Number(limit);
     const [properties, total] = await Promise.all([
-      Property.find(filter).sort({ createdAt: -1 }).skip(skip).limit(Number(limit)),
+      Property.find(filter).sort(sort).skip(skip).limit(Number(limit)),
       Property.countDocuments(filter),
     ]);
 
@@ -169,6 +192,23 @@ export const rejectProperty = async (req, res, next) => {
     );
     if (!property) return res.status(404).json({ error: 'Property not found' });
     res.json(property);
+  } catch (err) {
+    next(err);
+  }
+};
+
+export const getMyStats = async (req, res, next) => {
+  try {
+    const [total, pending, active] = await Promise.all([
+      Property.countDocuments({ landlordId: req.user._id }),
+      Property.countDocuments({ landlordId: req.user._id, status: 'pending' }),
+      Property.countDocuments({ landlordId: req.user._id, status: 'active' }),
+    ]);
+    const revenueAgg = await Property.aggregate([
+      { $match: { landlordId: req.user._id, status: 'active' } },
+      { $group: { _id: null, total: { $sum: '$rent' } } },
+    ]);
+    res.json({ total, pending, active, monthlyRevenue: revenueAgg[0]?.total || 0 });
   } catch (err) {
     next(err);
   }

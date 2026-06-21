@@ -323,5 +323,5 @@
   "deployedLinkReferences": {},
   "immutableReferences": {},
   "inputSourceName": "project/contracts/MockUSDT.sol",
-  "buildInfoId": "solc-0_8_24-583ad7346528647525e4ed8e34853b8c9ac507c5"
+  "buildInfoId": "solc-0_8_24-75b286a6093c1eba01c5f441028e486741b4854e"
 }

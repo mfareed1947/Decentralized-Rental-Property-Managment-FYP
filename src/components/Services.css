@@ -1,0 +1,195 @@
+.services {
+  /* padding: 5rem 0; */
+  background: #683829;
+  color: #fff;
+}
+
+.heading {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 20.8px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.services-title {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: 63px;
+  letter-spacing: -0.7px;
+  margin-top: 13px;
+  font-style: normal;
+  line-height: 1.2;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.service-item {
+  padding: 2rem;
+}
+
+.service-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  border-top: solid 1px #ffffff33;
+  padding-top: 1.5rem;
+}
+
+.service-number {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: 32px;
+  color: #ffffff;
+  min-width: 40px;
+}
+
+.service-title {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: 1.75rem;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0;
+}
+
+.service-description {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #ffffffbd;
+  letter-spacing: -0.2px;
+  margin-bottom: 1.5rem;
+}
+
+.service-link {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 11px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-transform: uppercase;
+  border: none;
+  background-color: #1a1a1e;
+  padding: 12px 12px 12px 12px;
+  padding-right: 10px;
+}
+.service-link i {
+  font-weight: 700;
+  font-size: 13px;
+  margin-left: 15px;
+  display: inline-block;
+  opacity: 1;
+}
+.service-link:hover {
+  background-color: #333337;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .services-grid {
+    max-width: 100%;
+    padding: 0 2rem;
+  }
+}
+
+@media (max-width: 968px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 0rem;
+  }
+
+  .service-item {
+    padding: 1.5rem 2rem;
+  }
+  
+  .services-title {
+    font-size: 48px;
+    margin-bottom: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .services {
+    padding: 3rem 0;
+  }
+
+  .services-title {
+    font-size: 36px;
+    margin-bottom: 2rem;
+    letter-spacing: -0.5px;
+  }
+
+  .service-header {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 1rem;
+  }
+
+  .service-title {
+    font-size: 1.5rem;
+  }
+  
+  .service-item {
+    padding: 1.5rem 1rem;
+  }
+  
+  .service-number {
+    font-size: 28px;
+  }
+  
+  .service-description {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 480px) {
+  .services {
+    padding: 2rem 0;
+  }
+  
+  .services-title {
+    font-size: 28px;
+    margin-bottom: 1.5rem;
+  }
+  
+  .service-title {
+    font-size: 1.25rem;
+  }
+  
+  .service-number {
+    font-size: 24px;
+    min-width: 35px;
+  }
+  
+  .service-description {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  
+  .service-link {
+    font-size: 10px;
+    padding: 10px;
+  }
+  
+  .service-link i {
+    font-size: 11px;
+    margin-left: 10px;
+  }
+}

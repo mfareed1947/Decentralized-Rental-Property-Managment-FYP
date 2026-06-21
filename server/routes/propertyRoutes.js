@@ -6,6 +6,7 @@ import {
   getProperties,
   getPropertyById,
   getMyProperties,
+  getMyStats,
   updateProperty,
   deleteProperty,
   approveProperty,
@@ -14,6 +15,7 @@ import {
 
 const router = Router();
 
+router.get('/mine/stats',    protect, authorize('landlord'), getMyStats);
 router.get('/mine',          protect, getMyProperties);
 router.get('/',              getProperties);
 router.get('/:id',           getPropertyById);

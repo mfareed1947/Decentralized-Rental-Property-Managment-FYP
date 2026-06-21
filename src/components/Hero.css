@@ -1,0 +1,344 @@
+/* .hero {
+  background-color: #ffffff;
+  /* padding-top: 100px; */
+  /* position: relative; */
+  /* display: flex; */
+  /* align-items: center; */
+  /* justify-content: flex-start; */
+  /* min-height: 30px; */
+  /* font-family: Instrument Serif, serif; */
+  /* overflow: hidden; */
+/* } */
+/* .heading{ */
+  /* font-family: Instrument Serif, serif; */
+/* } */
+/* .hero-inner {
+  min-width: 1200px;      /* controls left-right breathing space */
+  /* margin: 0 auto;        centers content */
+  /* display: flex; */
+  /* align-items: flex-start; */
+  /* gap: 10px;             🔥 THIS IS THE SPACE YOU WANT */
+/* } */ */
+/* .hero-content { */
+  /* flex: 1; */
+  /* max-width: 720px; */
+  /* text-align: left; */
+  /* padding: 40px 20px; */
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* gap: 12px; */
+  /* z-index: 1; */
+  /* margin-left: -30px; */
+  /* margin-bottom: -200px; */
+/* } */
+/* 
+.hero-content h4 {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #666;
+  font-family: "Instrument Sans", sans-serif;
+}
+.hero-content h1 {
+  font-size: 85px;
+  line-height: 1.05;
+  font-weight: 400;
+  color: #111;
+}
+
+.hero-subcontent {
+  flex: 1;
+  font-family: "Instrument Sans",sans-serif;
+  font-size: 16px;
+  color: #555;
+  max-width: 475px;
+}
+
+.hero-subcontent p {
+  font-family: "Instrument Sans", sans-serif;
+} */
+
+/* .hero-subheadings { */
+  /* margin-left: 85px; */
+/* } */
+/* .hero-subheadings {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.hero-subheadings h4 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 100;
+  color: #222;
+  font-family: "Instrument Sans", sans-serif;
+  letter-spacing: 0%;
+  line-height: 20.8px;
+}
+
+
+.hero-subcontent p {
+  margin: 12px 0 16px;
+  color: #555;
+}
+
+.hero-subcontent .hero-btn1,
+.hero-subcontent .hero-btn2 {
+  display: flex;
+  padding: 10px 10px;
+  border-radius: none;
+  font-weight: 300;
+  text-transform: uppercase;
+  font-size: 10px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  border: none;
+  margin-right: 8px; */
+  /* text-transform: uppercase; */
+}
+.hero-buttons {
+  /* display: flex; */
+  /* justify-content: center; center buttons */
+  /* align-items: center; */
+   /* space between buttons */
+  /* margin-top: 24px; */
+  /* flex-wrap: wrap; wrap on smaller screens */
+} */
+
+
+/* .hero-subcontent .hero-btn1 {
+  background: #683829;
+  color: #e8e5e4;
+} */
+
+/* .hero-btn1 { */
+  /* background-color: #683829; */
+  /* color: #e8e5e4; */
+  /* padding: 12px 24px; */
+  /* border: none; */
+  /* border-radius: 6px; */
+  /* cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.hero-btn1:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+  background-color: #53231f;
+} */
+
+/* .hero-btn2 {
+  background-color: #e8e5e4;
+  color: #1a1a1e;
+  border: 1.5px solid rgba(0, 0, 0, 0.18);
+  padding: 12px 24px; */
+  /* border-radius: 6px; */
+  /* cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.5px; */
+  /* transition: all 0.3s ease; */
+/* } */
+/*  */
+
+.hero-btn2:hover {
+  /* background-color: #a09d9c; */
+}
+
+.hero-images {
+  /* display: flex; */
+  /* flex-direction: row; */
+  /* margin-top: 20px; */
+  /* gap: 4px; */
+  /* padding:0 16px; */
+  /* justify-content: flex-start; */
+  /* align-items: center; */
+  /* overflow: hidden; */
+  /* box-sizing: content-box; */
+}
+
+.hero-images img {
+  /* flex: 1 1 0; */
+  /* flex: 1; */
+  /* width: 600px; */
+  /* height: 450px; */
+  /* object-fit: cover; */
+  /* border-radius: 4px; */
+  /* display: block; */
+}
+
+/* Responsive Design */
+/* @media (max-width: 1200px) {
+  .hero-subcontent {
+    left: 60%;
+    top: 50%;
+    max-width: 380px;
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 55px;
+  }
+
+  .hero-images img {
+    height: 280px;
+  }
+}
+
+@media (max-width: 968px) {
+  .hero {
+    flex-direction: column;
+    padding: 30px 20px;
+    min-height: auto;
+  }
+
+  .hero-content {
+    flex: 1 1 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-bottom: 0;
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .hero-subcontent {
+    position: static;
+    margin-left: 0;
+    max-width: 100%;
+    padding: 20px 0;
+    margin-top: 20px;
+  }
+
+  .hero-subheadings {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  .hero-content h1 {
+    font-size: 45px;
+  }
+
+  .hero-images {
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  .hero-images img {
+    height: 250px;
+    flex: 0 1 auto;
+    width: auto;
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 20px 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content h4 {
+    font-size: 9px;
+  }
+
+  .hero-subcontent {
+    padding: 15px 0;
+  }
+
+  .hero-subheadings h4 {
+    font-size: 12px;
+  }
+
+  .hero-images {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-images img {
+    max-width: 100%;
+    height: 200px;
+    width: 100%;
+  }
+
+  .hero-subcontent .hero-btn1,
+  .hero-subcontent .hero-btn2 {
+    padding: 8px 12px;
+    font-size: 9px;
+    margin-right: 5px;
+  }
+
+  .hero-btn2 {
+    padding: 10px 20px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 15px 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .hero-content {
+    padding: 15px 0;
+    gap: 8px;
+  }
+
+  .hero-subcontent {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .hero-images img {
+    height: 150px;
+  }
+
+  .hero-subheadings {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .hero-subheadings h4 {
+    font-size: 11px;
+    padding: 1px 3px;
+  }
+
+  .hero-subcontent .hero-btn1,
+  .hero-subcontent .hero-btn2 {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+  .hero-btn1 i {
+    margin-left: 5px;
+    font-size: 10px;
+  }
+} */

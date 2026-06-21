@@ -4,14 +4,61 @@ import LocationMap from "../../../components/propertydetail/LocationMap/Location
 import PropertyDescription from "../../../components/propertydetail/PropertyDescription/PropertyDescription";
 import PropertyFeatures from "../../../components/propertydetail/PropertyFeatures/PropertyFeatures";
 import PropertyHeader from "../../../components/propertydetail/PropertyHeader/PropertyHeader";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { FaArrowRight } from "react-icons/fa";
 import CTASection from "../../../components/ctasection/CTASection";
 import Footer from "../../../components/footer/Footer";
 import { useParams } from "react-router-dom";
-import { Star } from "lucide-react";
+import { Star, RefreshCw } from "lucide-react";
 import { api } from "../../../utils/api";
 import toast from "react-hot-toast";
+
+function UsdtCalculator({ rentPkr }) {
+  const [rate, setRate] = useState(null);
+  const [loading, setLoading] = useState(false);
+
+  const fetchRate = useCallback(() => {
+    setLoading(true);
+    fetch("https://api.coingecko.com/api/v3/simple/price?ids=tether&vs_currencies=pkr")
+      .then((r) => r.json())
+      .then((d) => setRate(d?.tether?.pkr || null))
+      .catch(() => setRate(null))
+      .finally(() => setLoading(false));
+  }, []);
+
+  useEffect(() => { fetchRate(); }, [fetchRate]);
+
+  const usdt = rate && rentPkr ? (rentPkr / rate).toFixed(2) : null;
+
+  return (
+    <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
+      <div className="flex items-center justify-between mb-4">
+        <h3 className="text-lg font-semibold text-gray-800">Price in USDT</h3>
+        <button onClick={fetchRate} disabled={loading} className="p-1.5 rounded-lg hover:bg-gray-100 cursor-pointer transition" title="Refresh rate">
+          <RefreshCw size={14} className={`text-gray-400 ${loading ? "animate-spin" : ""}`} />
+        </button>
+      </div>
+      <div className="flex items-end gap-3 mb-2">
+        <div>
+          <p className="text-xs text-gray-400 mb-1">Monthly rent</p>
+          <p className="text-2xl font-serif font-bold text-gray-900">PKR {rentPkr?.toLocaleString()}</p>
+        </div>
+        <p className="text-gray-300 text-xl mb-1">≈</p>
+        <div>
+          <p className="text-xs text-gray-400 mb-1">USDT</p>
+          <p className="text-2xl font-serif font-bold text-green-600">
+            {usdt ? `${usdt} USDT` : "—"}
+          </p>
+        </div>
+      </div>
+      {rate ? (
+        <p className="text-xs text-gray-400">Rate: 1 USDT = PKR {rate.toLocaleString()} · via CoinGecko</p>
+      ) : (
+        <p className="text-xs text-red-400">Could not fetch live rate</p>
+      )}
+    </div>
+  );
+}
 
 function PropertyDetail() {
   const { id } = useParams();
@@ -63,6 +110,7 @@ function PropertyDetail() {
               />
               <PropertyDescription description={propertyData.description} />
               <PropertyFeatures features={propertyData.features} />
+              <UsdtCalculator rentPkr={propertyData.rent} />
 
               {/* Landlord Info Card */}
               <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">

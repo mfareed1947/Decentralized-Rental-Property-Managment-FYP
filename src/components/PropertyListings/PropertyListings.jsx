@@ -106,7 +106,12 @@ const PropertyListings = ({
         {/* Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {visibleProperties.map((item) => (
-            <div key={item._id ?? item.id} className="relative group overflow-hidden">
+            <Link
+              key={item._id ?? item.id}
+              to={`/propertydetail/${item._id ?? item.id}`}
+              state={{ property: item }}
+              className="relative group overflow-hidden block cursor-pointer"
+            >
               {/* Image */}
               {item.images?.[0] ? (
                 <img
@@ -119,7 +124,7 @@ const PropertyListings = ({
               )}
 
               {/* Overlay */}
-              <div className="absolute inset-0 bg-black/30"></div>
+              <div className="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition duration-300"></div>
 
               {/* Content */}
               <div className="absolute bottom-2 left-6 right-6 text-white">
@@ -127,14 +132,9 @@ const PropertyListings = ({
                   <div className="mt-2">
                     <p className="text-lg mb-4">{item.location}</p>
                     <h3 className="text-3xl mb-2">PKR {item.rent?.toLocaleString()}/mo</h3>
-
-                    <Link
-                      to={`/propertydetail/${item._id ?? item.id}`}
-                      state={{ property: item }}
-                      className="bg-white flex gap-4 items-center text-black px-4 py-2 text-xs uppercase tracking-wider hover:bg-black hover:text-white transition"
-                    >
-                      More Detail <FaArrowRight></FaArrowRight>
-                    </Link>
+                    <span className="bg-white flex gap-4 items-center text-black px-4 py-2 text-xs uppercase tracking-wider group-hover:bg-black group-hover:text-white transition w-fit">
+                      More Detail <FaArrowRight />
+                    </span>
                   </div>
 
                   <div className="mb-4 uppercase divide-y divide-white/30">
@@ -142,12 +142,10 @@ const PropertyListings = ({
                       <span className="text-xl">{item.beds}</span>
                       <span className="text-lg tracking-widest">Bedrooms</span>
                     </div>
-
                     <div className="grid grid-cols-[80px_auto] gap-6 items-center py-3">
                       <span className="text-xl">{item.baths}</span>
                       <span className="text-lg tracking-widest">Bathroom</span>
                     </div>
-
                     <div className="grid grid-cols-[80px_auto] gap-6 items-center py-3">
                       <span className="text-xl">{item.area?.toLocaleString()}</span>
                       <span className="text-lg tracking-widest">Sqft</span>
@@ -155,7 +153,7 @@ const PropertyListings = ({
                   </div>
                 </div>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

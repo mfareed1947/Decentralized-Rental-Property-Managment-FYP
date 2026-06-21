@@ -15,7 +15,7 @@ export interface MockUSDT$Type {
   readonly deployedLinkReferences: {};
   readonly immutableReferences: {};
   readonly inputSourceName: "project/contracts/MockUSDT.sol";
-  readonly buildInfoId: "solc-0_8_24-583ad7346528647525e4ed8e34853b8c9ac507c5";
+  readonly buildInfoId: "solc-0_8_24-75b286a6093c1eba01c5f441028e486741b4854e";
 };
 
 import "hardhat/types/artifacts";
